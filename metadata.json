@@ -1,0 +1,6 @@
+{
+  "name": "Beyond the Pages",
+  "description": "A modern hybrid online and in-person book club community app featuring mood themes, spoiler-safe discussions, a live Meeting Companion, event calendar with smart RSVPs, Open Library book pitching, Book Bingo, quote boards, and an archive bookshelf.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
